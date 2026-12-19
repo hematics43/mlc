@@ -1,673 +1,1542 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>matHemantics Learning Classes | Indore</title>
-  
-  <meta name="description" content="Best coaching classes in Indore for Class 9-12 Commerce & Science. Expert teaching in Mathematics, Accounts, Economics, Physics, Chemistry. Concept-based learning for top results."/>
-  <meta name="keywords" content="coaching classes indore, maths classes indore, commerce coaching indore, science coaching indore, best tuition indore">
-  <meta name="author" content="Hemant Gavde">
-<meta property="og:title" content="Best Coaching Classes in Indore">
-<meta property="og:description" content="Top Maths, Science & Commerce Coaching in Indore">
-<meta property="og:type" content="website">
-  <link rel="icon" href="https://via.placeholder.com/32/0a4c8a/ffffff?text=HC" type="image/x-icon"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  
-  <style>
-  .book-corner{
-  position: fixed;
-  top: 50%;
-  right: 15px;
-  display: flex;
-  gap: 10px;
-  z-index: 9999;
-}
-html, body {
-  overflow-x: hidden;
-}
-.book-btn{
-  width: 55px;
-  height: 80px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  writing-mode: vertical-rl;
-  text-orientation: mixed;
-  font-weight: bold;
-  font-size: 13px;
-  color: white;
-  text-decoration: none;
-  border-radius: 4px;
-  box-shadow: 0 5px 10px rgba(6, 10, 245, 0.3);
-  transition: transform 0.2s, box-shadow 0.2s;
-  font-family: Georgia, serif;
-}
-
-.book-btn:hover{
-  transform: translateY(-5px);
-  box-shadow: 0 10px 18px rgba(0,0,0,0.4);
-}
-
-/* book colors */
-.amazon-book{
-  background: linear-gradient(180deg,#48f304,#125702);
-}
-
-.goodreads-book{
-  background: linear-gradient(180deg,#054df5,#041760);
-}
-    * { box-sizing: border-box; margin:0; padding:0; }
-    body {
-      font-family: 'Poppins', 'Segoe UI', sans-serif;background: #f8f9fc;
-      color: #333;
-      line-height: 1.5;
-      overflow-x: hidden;
-
-    }
-    html { scroll-behavior: smooth; }
-
-    header {
-      background: linear-gradient(135deg, #0a4c8a 0%, #1565c0 100%);
-      color: white;
-      text-align: center;
-      padding: 45px 15px 35px;
-      position: relative;
-    }
-    header h1 {
-  letter-spacing: 1px;
-}
-input, textarea, select {
-  font-size: 16px;
-}
-img {
-  max-width: 100%;
-  height: auto;
-}
-    .logo-container { margin-bottom: 12px; }
-    .logo {
-      width: 90px;
-      height: 90px;
-      border-radius: 50%;
-      border: 3px solid white;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
-      object-fit: contain;
-      background: white;
-      transition: transform 0.3s ease;
-    }
-    .logo:hover { transform: scale(1.08); }
-
-    header h1 {
-  font-size: 2.5rem;
-  margin-bottom: 8px;
-  font-weight: 700;
-  /* ✨ Glow + shadow */
-  text-shadow: 
-    0 2px 5px rgba(28, 228, 85, 0.3),
-    0 0 10px rgba(227, 66, 66, 0.3),
-    0 0 20px rgba(233, 99, 21, 0.4);
-animation: shine 3s infinite linear;
-background-size: 200% auto;
-
-@keyframes shine {
-  0% { background-position: 0% center; }
-  100% { background-position: 200% center; }
-}
-  letter-spacing: 1px;
-}
-    header p { font-size: 1.15rem; opacity: 0.95; margin: 0 auto; max-width: 700px; }
-
-    .hero-cta { margin-top: 20px; }
-    .btn {
-      display: inline-block;
-      padding: 14px 26px;
-      margin: 8px 6px;
-      border-radius: 50px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 1.1rem;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-    }
-    .btn-primary   { background: #25D366; color: white; }
-    .btn-primary:hover { background: #1ebe4d; transform: translateY(-3px); }
-    .btn-outline   { border: 2px solid white; color: white; }
-    .btn-outline:hover { background: white; color: #0a4c8a; transform: translateY(-3px); }
-.btn:hover {
-  transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
-}
-    nav {
-  background: #0f0f0f;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 6px 5px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
-}
-
-nav a {
-  flex: 1;                 /* auto adjust width */
-  text-align: center;
-  color: white;
-  padding: 10px 4px;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: clamp(9px, 2.2vw, 13px);
-  transition: 0.3s;
-  white-space: nowrap;     /* keep single line */
-  letter-spacing: 0.3px;
-
-}
-    nav a:hover { background: #333; }
-
-    section { padding: 60px 20px; max-width: 1200px; margin: auto; }
-    h2 {
-      text-align: center;
-      color: #0a4c8a;
-      margin-bottom: 40px;
-      font-size: 2.4rem;
-      position: relative;
-    }
-    h2::after {
-      content: '';
-      width: 90px;
-      height: 4px;
-      background: #25D366;
-      display: block;
-      margin: 12px auto 0;
-      border-radius: 2px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 10fr));
-      gap: 13px;
-    }
-    .card {
-      background: white;
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
-      transition: all 0.4s ease;
-      padding: 25px;
-      text-align: center;
-    }
-    .card:hover {
-      transform: translateY(-12px) scale(1.02);
-      box-shadow: 0 20px 45px rgba(0,0,0,0.15);
-    }
-    .card i { font-size: 3rem; color: #0a4c8a; margin-bottom: 18px; }
-    .card h3 { color: #0a4c8a; margin-bottom: 12px; font-size: 1.5rem; }
-   .card p {
-  font-size: 1rem;
-  color: #555;
-}
-
-    .testimonial .stars { color: #f39c12; font-size: 2rem; margin-bottom: 10px; }
-
-    /* ── GALLERY ── */
-    .gallery-container {
-      overflow-x: auto;
-      overflow-y: hidden;
-      white-space: nowrap;
-      padding: 15px 0;
-      -webkit-overflow-scrolling: touch;           /* Smooth momentum scrolling on iOS */
-      scrollbar-width: thin;                        /* Firefox */
-      scrollbar-color: #25D366 #e0e0e0;
-    }
-    .gallery-container::-webkit-scrollbar {
-      height: 8px;
-    }
-    .gallery-container::-webkit-scrollbar-track {
-      background: #e0e0e0;
-      border-radius: 10px;
-    }
-    .gallery-container::-webkit-scrollbar-thumb {
-      background: #25D366;
-      border-radius: 10px;
-    }
-    .gallery {
-      display: inline-flex;
-      gap: 16px;
-    }
-    .gallery img {
-      height: 220px;                          /* Fixed height – change as needed */
-      width: auto;
-      border-radius: 12px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-      object-fit: cover;
-      transition: transform 0.3s ease;
-    }
-    .gallery img:hover {
-      transform: scale(1.04);
-    }
-
-    .float-whatsapp {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #25D366;
-      color: white;
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.6rem;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-      z-index: 9999;
-      text-decoration: none;
-      transition: all 0.3s;
-    }
-    .float-whatsapp:hover { transform: scale(1.2); }
-
-.float-call {
-      position: fixed;
-      bottom: 20px;
-      left: 20px;
-      background: #0a4c8a;
-      color: white;
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.6rem;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-      z-index: 9999;
-      text-decoration: none;
-      transition: all 0.3s;
-    }
-    .float-call:hover { transform: scale(1.2); }
-
-
-    footer {
-      background: #0a4c8a;
-      color: white;
-      text-align: center;
-      padding: 10px 10px;
-      margin-top: 10px;
-    }
-
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.7);
-      z-index: 10000;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .modal-content {
-      background: rgb(223, 224, 232);
-      border-radius: 18px;
-      max-width: AUTO;
-      width: 100%;
-      padding: 30px;
-      position: relative;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
-    }
-    .close {
-  position: absolute;
-  top: 10px;
-  right: 15px;
-  font-size: 28px;
-  cursor: pointer;
-  color: #666;
-  z-index: 10001; /* 🔥 important */
-  padding: 5px 10px;
-}
-    .close:hover { color: #000; }
-
-    #welcomeModal .modal-content { text-align: center; }
-    #welcomeModal h2 { color: #0a4c8a; margin-bottom: 25px; }
-    #welcomeModal p { font-size: 1.15rem; margin-bottom: 30px; }
-
-    .map-container {
-      margin-top: 30px;
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
-    }
-    .map-container iframe {
-      width: 100%;
-      height: 320px;
-      border: 0;
-    }
-
-    nav {
-  display: flex;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  white-space: nowrap;
-}
-#quote-box p {
-  display: none;
-  font-size: 16px;
-  text-align: center;
-  color: #e3f2fd;
-  font-weight: 500;
-
-
-}
-#quote-box p.active {
-  display: block;
-}
-.card {
-  animation: fadeUp 0.8s ease;
-}
-.modal-content {
-  max-height: 90vh;
-  overflow-y: auto;
-}
-
-@media (max-width: 600px) {
-  .modal-content {
-    padding: 20px;
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>matHemantics Learning Classes | For Classes 5–12, College Maths & Govt Exams</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        },
+                        amber: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth page transition animation */
+        .page-view {
+            animation: pageFadeIn 0.25s ease-out;
+        }
+        @keyframes pageFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+      .b3-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.72);
+    backdrop-filter: blur(4px);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  .b3-overlay.active { display: flex; }
+  .b3-modal {
+    background: #ffffff;
+    max-width: 560px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    position: relative;
+    animation: b3Pop 0.25s ease-out;
+  }
+  @keyframes b3Pop {
+    from { transform: scale(0.93); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  .b3-header {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 24px 24px 18px;
+    border-radius: 20px 20px 0 0;
+    position: relative;
+  }
+  .b3-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  .b3-close:hover { background: rgba(255,255,255,0.28); }
+  .b3-badge {
+    display: inline-block;
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  .b3-header h2 { margin: 0 0 6px; font-size: 22px; line-height: 1.3; }
+  .b3-header p { margin: 0; font-size: 14px; color: #cbd5e1; }
+  .b3-body { padding: 18px 22px 22px; display: flex; flex-direction: column; gap: 12px; }
+  .b3-card {
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #f59e0b;
     border-radius: 12px;
+    padding: 14px;
+    background: #f8fafc;
   }
-}
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(40px);
+  .b3-card-top { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+  .b3-num {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #0f172a;
+    color: #f59e0b;
+    font-weight: 800;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  .b3-card h3 { margin: 0; font-size: 15px; color: #0f172a; }
+  .b3-card p { margin: 0 0 10px; font-size: 13px; color: #475569; line-height: 1.45; }
+  .b3-demo-btn {
+    background: #1e3a8a;
+    color: #fff;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
   }
-}
-</style>
-</head>
-<body>
-<div style="background:#25D366;color:white;text-align:center;padding:8px;font-weight:600;">
-  Admissions Open for 2026-27 | Limited Seats 🚀
-</div>
-<header>
-  <div class="logo-container">
-    <img src="logo.png" alt="Hemant Coaching Classes Logo" class="logo">
-  </div>
-  <h1>matHemantics Learning Classes</h1>
-  <p>Best Coaching Classes in Indore for Maths, Science & Commerce</p><br>
-  <div id="quote-box">
-  <p>"Imagination is more important than knowledge." – Albert Einstein</p>
-  <p>"Science is a way of thinking much more than it is a body of knowledge." – Carl Sagan</p>
-  <p>"The important thing is not to stop questioning." – Albert Einstein</p>
-  <p>"Somewhere, something incredible is waiting to be known." – Carl Sagan</p>
-  <p>"If I have seen further it is by standing on the shoulders of Giants." – Isaac Newton</p>
-  <p>"Equipped with his five senses, man explores the universe around him." – Edwin Hubble</p>
-  <p>"What we know is a drop, what we don't know is an ocean." – Isaac Newton</p>
-  <p>"Research is what I'm doing when I don't know what I'm doing." – Wernher von Braun</p>
-  <p>"The good thing about science is that it's true whether or not you believe in it." – Neil deGrasse Tyson</p>
-  <p>"Some people don't like change, but you need to embrace change." – Bill Gates</p>
-</div>
-  
-  <div class="hero-cta">
-    <a href="https://wa.me/919685165987" class="btn btn-primary" target="_blank">
-      <i class="fab fa-whatsapp"></i> Enquire on WhatsApp</a>
-  </div>
-</header>
-
-<nav>
-  <a href="#about" onclick="openModal('aboutModal')">About</a>
-  <a href="#courses">Batches</a>
-  <a href="#students">Reviews</a>
-  <a href="#articles">Why MLC??</a>
-  <a href="#facilities">Facilities</a>
-  <!-- <a href="#gallery">Facilities</a>Added link to gallery -->
-  <a href="#contact" onclick="openModal('contactModal')">Contact</a>
-</nav>
-
-<section id="courses">
-  <h2>Our Batches 2026-27</h2>
-  <div class="grid">
-    <div class="card">
-      <i class="fas fa-calculator"></i>
-      <h3>Class 11th & 12th Commerce</h3>
-      <p>Accounts | Economics | Business Maths<br></p><p>(CBSE / MP Board)</p>
-    </div>
-    <div class="card">
-      <i class="fas fa-flask"></i>
-      <h3>Class 11th & 12th Science (PCM)</h3>
-      <p>Mathematics | Physics | Chemistry<br></p><p>(CBSE / MP Board)</p>
-    </div>
-    <div class="card">
-      <i class="fas fa-compass"></i>
-      <h3>Class 9 & 10 Foundation</h3>
-      <p>Mathematics | Science </p><p>(CBSE / MP Board)</p>
-    </div>
-    <div class="card">
-      <i class="fas fa-pencil-alt"></i>
-      <h3>Class 5th, 6th, 7th & 8th</h3>
-      <p>All Subjects</p><p>(CBSE / MP Board)</p>
-    </div>
-    <div class="card">
-      <i class="fas fa-laptop-code"></i>
-      <h3>College Courses</h3>
-      <p>Mathematics | Computer & More</p><p>(All University)</p>
-    </div>
-  </div>
-</section>
-
-<section id="students">
-  <h2>What Our Students Say</h2>
-  <div class="grid">
-    <div class="card testimonial">
-      <div class="stars">★★★★★</div>
-      <p>"Best coaching for mathematics in Indore. Concepts became very clear — highly recommended!"</p>
-      <b>— Rahul Sharma, Class 12</b>
-    </div>
-    <div class="card testimonial">
-      <div class="stars">★★★★★</div>
-      <p>"Accounts marks improved from 62 to 94 in 8 months. Thank you sir for excellent guidance."</p>
-      <b>— Sneha Jain, Class 12</b>
-    </div>
-    <div class="card testimonial">
-      <div class="stars">★★★★★</div>
-      <p>"Physics felt tough before — now it's my favourite. Great teaching style!"</p>
-      <b>— Aryan Patel, Class 11</b>
-    </div>
-  </div>
-</section>
-
-<section id="articles">
-  <h2>Why MLC?</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Clear Concepts | Strong Basics | Better Results</h3>
-      <p><b>We (MLC)</b> focuses on clear concepts, personal attention, and strong basics, helping students improve confidence and achieve better results in mathematics.</p><br>
-        <p><b>Daily practice • Master NCERT • Solve past papers • Revise formulas weekly.</b></p>
-    </div>
-    
-  </div>
-</section>
-
-<!-- ── NEW GALLERY SECTION 
-<section id="gallery">
-  <h2>Our Coaching Gallery</h2>
-  <div class="gallery-container">
-    <div class="gallery">
-      <img src="https://via.placeholder.com/400x220/0a4c8a/ffffff?text=Classroom+1" alt="Classroom Session 1">
-    </div>
-  </div>
-  </section>-->
-
-
-<section id="facilities">
-  <h2>Our Key Features & Facilities</h2>
-    <div class="grid">
-    <div class="card">
-      <i class="fas fa-user-graduate"></i>
-      <h3>Personal Attention</h3>
-      <p>Small batch sizes ensure individual focus on every student.</p>
+  .b3-demo-btn:hover { background: #1e40af; }
+  .b3-wa-btn {
+    display: block;
+    text-align: center;
+    background: #16a34a;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 4px;
+  }
+  .b3-wa-btn:hover { background: #15803d; }  
+    </style>
+    <div id="best3Overlay" class="b3-overlay" role="dialog" aria-modal="true" aria-labelledby="b3Title">
+  <div class="b3-modal">
+    <div class="b3-header">
+      <button class="b3-close" onclick="closeBest3Popup()" aria-label="Close popup">&times;</button>
+      <span class="b3-badge">★ Special Recommendation</span>
+      <h2 id="b3Title">Kamzor aur Shuruaat Karne Walo ke Liye Best 3</h2>
+      <p>Zero se strong base banane ke liye sabse bharosemand batches.</p>
     </div>
 
-    <div class="card">
-      <i class="fas fa-book-open"></i>
-      <h3>Concept-Based Learning</h3>
-      <p>Strong focus on fundamentals and clarity of concepts.</p>
-    </div>
+    <div class="b3-body">
+      <div class="b3-card">
+        <div class="b3-card-top">
+          <span class="b3-num">1</span>
+          <h3>Basic Foundation Batch (Class 5th–10th All Subjects)</h3>
+        </div>
+        <p>Maths, Science aur English ki basic concept clarity — bilkul zero level se, har chapter ke baad easy practice.</p>
+        <a href="#contact" class="b3-demo-btn" onclick="selectBest3Course('5th to 10th (All Subjects)')">Book Free Demo</a>
+      </div>
 
-    <div class="card">
-      <i class="fas fa-clipboard-check"></i>
-      <h3>Regular Tests</h3>
-      <p>Weekly tests and performance analysis for improvement.</p>
-    </div>
+      <div class="b3-card">
+        <div class="b3-card-top">
+          <span class="b3-num">2</span>
+          <h3>Zero-to-Hero PCM Starter (Class 11th–12th)</h3>
+        </div>
+        <p>Physics, Chemistry aur Maths ke dar ko door karein — formulas, derivations aur numericals step-by-step.</p>
+        <a href="#contact" class="b3-demo-btn" onclick="selectBest3Course('11th & 12th PCM')">Book Free Demo</a>
+      </div>
 
-    <div class="card">
-      <i class="fas fa-file-alt"></i>
-      <h3>Study Material</h3>
-      <p>Well-structured notes, assignments, and practice papers.</p>
-    </div>
+      <div class="b3-card">
+        <div class="b3-card-top">
+          <span class="b3-num">3</span>
+          <h3>Govt Exam Basics & Fast Maths Batch</h3>
+        </div>
+        <p>Beginners ke liye Arithmetic, shortcuts, reasoning basics aur daily topic-wise test practice.</p>
+        <a href="#contact" class="b3-demo-btn" onclick="selectBest3Course('Govt Exam Tayyari')">Book Free Demo</a>
+      </div>
 
-    <div class="card">
-      <i class="fas fa-chart-line"></i>
-      <h3>Result-Oriented Approach</h3>
-      <p>Focused preparation for board exams and top results.</p>
-    </div>
-
-    <div class="card">
-      <i class="fas fa-clock"></i>
-      <h3>Doubt Sessions</h3>
-      <p>Extra classes for clearing doubts and revision.</p>
-    </div>
-
-  </div>
-</section>
-<footer>
-  <p>© 2026 matHemantics Learning Classes | Indore</p>
-</footer>
-
-<a href="https://wa.me/919685165987?text=Hello%20Sir%2C%20I%20want%20to%20know%20about%20admission" class="float-whatsapp" target="_blank">
-  <i class="fab fa-whatsapp"></i>
-</a>
-<!-- Call Button -->
-<a href="tel:+919685165987" 
-   class="float-call" target="_blank">
-  <i class="fa-solid fa-phone"></i>
-  </a>
-
-
-
-<!-- About Modal -->
-<div id="aboutModal" class="modal">
-  <div class="modal-content">
-    <span class="close" onclick="closeModal('aboutModal')">×</span>
-    <h2>About Us</h2>
-    
-   <b>About Our Coaching Classes</b>
-<p style="text-align: justify;">
-Our coaching classes are dedicated to helping students build a strong foundation in Mathematics and academic excellence.
-We focus on clear concepts, practical understanding, and personalized attention so that every student can improve their performance and confidence in studies.
-With structured teaching methods, regular practice sessions, and continuous guidance, our goal is to help students learn, achieve, and excel in their academic journey.
-</p><br>
-
-<b>About Hemant Gavde</b>
-<p style="text-align: justify;">
-Hemant Gavde is an experienced Mathematics educator with 11+ years of teaching experience in both coaching and college-level education.
-He is also a recognized author on <a href="https://www.amazon.in/stores/Hemant-Gavde/author/B0GN3FR5Q3" target="_blank" style="color:#ff9800; text-decoration:none; font-weight:600;">Amazon</a>, contributing meaningful books that inspire and educate society.<br>
-He holds a Master’s degree in Mathematics and has taught students at various academic levels. His teaching approach focuses on simplifying complex mathematical concepts and helping students understand mathematics in a clear and practical way.
-He has also served as Assistant Professor of Mathematics at college level and has teaching experience with higher education students, which adds depth and expertise to his coaching methodology.
-With a passion for teaching and guiding students, Hemant Gavde aims to inspire learners to develop strong analytical skills and confidence in mathematics.
-</p>
-  </div>
-</div>
-
-<!-- Contact Modal with Google Maps -->
-<div id="contactModal" class="modal">
-  <div class="modal-content">
-    <span class="close" onclick="closeModal('contactModal')">×</span>
-    <h2>Contact Us</h2>
-    
-    <b><p style="font-family:'Poppins', sans-serif; font-size:20px; color:#1a237e; margin:6px 0;">
-  <b>👤 Hemant Gavde</b>
-</p>
-
-<p style="font-family:'Poppins', sans-serif; font-size:16px; color:#2e7d32; margin:6px 0;">
-  <b>📞 Call / WhatsApp:</b> 
-  <a href="tel:+919685165987" style="color:#2e7d32; text-decoration:none; font-weight:600;">
-    +91 9685165987
-  </a>
-</p>
-
-<p style="font-family:'Poppins', sans-serif; font-size:16px; color:#d84315; margin:6px 0;">
-  <b>📍 Address:</b> 49/2 Moti Tabela, Near Collector Office, Indore-452001, M.P.
-</p></b>
-
-
-    
-    <div class="map-container">
-      <!-- REPLACE WITH YOUR REAL GOOGLE MAPS IFRAME -->
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d230.03022992004227!2d75.85412386804823!3d22.710256965038248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fdf69195a90b%3A0x25bda699b07fbfa5!2smatHemantics%20Learning%20Classes!5e0!3m2!1sen!2sin!4v1773310355735!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
-
-    <div style="margin-top:25px; text-align:center;">
-      <a href="https://wa.me/919685165987?text=Hello%20Sir%2C%20I%20want%20to%20know%20about%20admission" class="btn btn-primary" target="_blank">
-        <i class="fab fa-whatsapp"></i> WhatsApp Message
+      <!-- TODO: Replace with your real WhatsApp number (with country code 91) -->
+      <a href="https://wa.me/919685165987?text=Hello%2C%20I%20want%20to%20know%20about%20the%20Best%203%20Beginner%20Batches" target="_blank" rel="noopener" class="b3-wa-btn">
+        Chat on WhatsApp Direct
       </a>
     </div>
   </div>
 </div>
-<script>
-  const quotes = document.querySelectorAll("#quote-box p");
-  let index = 0;
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-white flex flex-col min-h-screen">
 
-  function showQuote() {
-    quotes.forEach(q => q.classList.remove("active"));
-    quotes[index].classList.add("active");
-    index = (index + 1) % quotes.length;
-  }
+    <!-- ==================== NAVIGATION BAR (PERSISTENT) ==================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo (Easy to rename) -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 flex items-center justify-center text-amber-400 shadow-md group-hover:bg-navy-800 transition-colors">
+                        <div>
+                            <img src="logo.png" alt="A descriptive caption for accessibility" width="150" height="100">
+                        </div>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-extrabold text-navy-900 tracking-tight leading-none">matHemantics Learning</span>
+                        <span class="block text-[11px] font-semibold uppercase tracking-widest text-amber-600 mt-0.5">Classes</span>
+                    </div>
+                </a>
 
-  showQuote(); // show first quote
-  setInterval(showQuote, 5000); // change every 3 seconds
-</script>
-<script>
-function openModal(id) {
-  document.getElementById(id).style.display = "flex";
-}
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600">
+                    <a href="#home" data-route="home" class="nav-link hover:text-navy-900 py-2 border-b-2 border-transparent transition-colors">Home</a>
+                    <a href="#courses" data-route="courses" class="nav-link hover:text-navy-900 py-2 border-b-2 border-transparent transition-colors">Courses</a>
+                    <a href="#students-corner" data-route="students-corner" class="nav-link hover:text-navy-900 py-2 border-b-2 border-transparent transition-colors">Students Corner</a>
+                    <a href="#articles" data-route="articles" class="nav-link hover:text-navy-900 py-2 border-b-2 border-transparent transition-colors">Articles</a>
+                    <a href="#resources" data-route="resources" class="nav-link hover:text-navy-900 py-2 border-b-2 border-transparent transition-colors">Resources</a>
+                    <a href="#location" data-route="location" class="nav-link hover:text-navy-900 py-2 border-b-2 border-transparent transition-colors">Location</a>
+                </nav>
 
-function closeModal(id) {
-  document.getElementById(id).style.display = "none";
-}
+                <!-- Desktop CTA Button -->
+                <div class="hidden lg:flex items-center gap-3">
+                    <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold text-sm shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        Book Free Demo
+                    </a>
+                </div>
 
-/* 🔥 FIX FOR MOBILE CLICK ISSUE */
-document.querySelectorAll('.close').forEach(btn => {
-  btn.addEventListener('click', function () {
-    this.closest('.modal').style.display = 'none';
-  });
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-navy-900">
+                    <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
 
-  btn.addEventListener('touchstart', function () {
-    this.closest('.modal').style.display = 'none';
-  });
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#home" data-route="home" class="mobile-link nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-100">Home</a>
+            <a href="#courses" data-route="courses" class="mobile-link nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-100">Courses</a>
+            <a href="#students-corner" data-route="students-corner" class="mobile-link nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-100">Students Corner</a>
+            <a href="#articles" data-route="articles" class="mobile-link nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-100">Articles by Author</a>
+            <a href="#resources" data-route="resources" class="mobile-link nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-100">Connect & Resources</a>
+            <a href="#location" data-route="location" class="mobile-link nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-100">Location & Map</a>
+            <a href="#contact" class="mobile-link block mt-3 text-center px-5 py-3 rounded-xl bg-amber-500 text-navy-950 font-bold text-base shadow-sm">
+                Book Free Demo / Contact
+            </a>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN MULTI-PAGE CONTAINER ==================== -->
+    <main class="flex-grow">
+
+        <!-- =================================================================
+             PAGE 1: HOME (#home)
+             ================================================================= -->
+        <div id="page-home" data-page="home" class="page-view">
+            <!-- Hero Banner -->
+            <section class="relative bg-navy-900 text-white overflow-hidden">
+                <div class="absolute inset-0 opacity-10 pointer-events-none">
+                    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-400 blur-3xl"></div>
+                    <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-indigo-500 blur-3xl"></div>
+                </div>
+
+                <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <div class="lg:col-span-7 text-center lg:text-left">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-amber-400 text-xs sm:text-sm font-semibold mb-6">
+                                <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                                Admissions Open • Offline & Online Batches
+                            </div>
+                            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                                Master Concepts. <br class="hidden sm:block" />
+                                <span class="text-amber-400">Build Your Future.</span>
+                            </h1>
+                            <p class="mt-6 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                                Result-oriented coaching for <strong class="text-white">Classes 5th to 10th (All Subjects)</strong>, <strong class="text-white">11th & 12th PCM</strong>, <strong class="text-white">College Mathematics</strong>, and <strong class="text-white">Government Exam Tayyari</strong> with bilingual (Hindi/English) support.
+                            </p>
+
+                            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                                <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold text-base shadow-lg hover:shadow-amber-500/25 transition-all text-center">
+                                    Book Free Demo Class
+                                </a>
+                                <a href="#courses" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-base transition-all text-center">
+                                    Explore All Courses
+                                </a>
+                            </div>
+
+                            <!-- Stats / Trust Strip -->
+                            <div class="mt-10 pt-8 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center lg:text-left">
+                                <div>
+                                    <p class="text-xl sm:text-2xl font-extrabold text-amber-400">Small</p>
+                                    <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Batch Sizes</p>
+                                </div>
+                                <div>
+                                    <p class="text-xl sm:text-2xl font-extrabold text-amber-400">100%</p>
+                                    <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Concept Clarity</p>
+                                </div>
+                                <div>
+                                    <p class="text-xl sm:text-2xl font-extrabold text-amber-400">Weekly</p>
+                                    <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Mock Tests</p>
+                                </div>
+                                <div>
+                                    <p class="text-xl sm:text-2xl font-extrabold text-amber-400">1-on-1</p>
+                                    <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Doubt Sessions</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Quick Navigation Card -->
+                        <div class="lg:col-span-5">
+                            <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-100">
+                                <div class="flex items-center justify-between mb-6">
+                                    <div>
+                                        <h2 class="text-lg font-bold text-navy-900">Academic Streams</h2>
+                                        <p class="text-xs text-slate-500 mt-0.5">Click to view full course page</p>
+                                    </div>
+                                    <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-xs font-bold">4 Tracks</span>
+                                </div>
+                                <div class="space-y-3.5">
+                                    <a href="#courses" class="flex items-start gap-4 p-3.5 rounded-xl bg-slate-50 hover:bg-amber-50 border border-slate-100 hover:border-amber-200 transition-colors">
+                                        <div class="w-10 h-10 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center font-bold shrink-0">01</div>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-navy-900">Classes 5th to 10th (All Subjects)</h3>
+                                            <p class="text-xs text-slate-600 mt-0.5">Strong school foundation & board exam prep</p>
+                                        </div>
+                                    </a>
+                                    <a href="#courses" class="flex items-start gap-4 p-3.5 rounded-xl bg-slate-50 hover:bg-amber-50 border border-slate-100 hover:border-amber-200 transition-colors">
+                                        <div class="w-10 h-10 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center font-bold shrink-0">02</div>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-navy-900">Classes 11th & 12th (PCM)</h3>
+                                            <p class="text-xs text-slate-600 mt-0.5">Physics, Chemistry, Maths • Board + JEE base</p>
+                                        </div>
+                                    </a>
+                                    <a href="#courses" class="flex items-start gap-4 p-3.5 rounded-xl bg-slate-50 hover:bg-amber-50 border border-slate-100 hover:border-amber-200 transition-colors">
+                                        <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold shrink-0">03</div>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-navy-900">College Mathematics</h3>
+                                            <p class="text-xs text-slate-600 mt-0.5">B.Sc, M.Sc, B.Tech, BA, BCA, MCA semester/yearly coaching</p>
+                                        </div>
+                                    </a>
+                                    <a href="#courses" class="flex items-start gap-4 p-3.5 rounded-xl bg-slate-50 hover:bg-amber-50 border border-slate-100 hover:border-amber-200 transition-colors">
+                                        <div class="w-10 h-10 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center font-bold shrink-0">04</div>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-navy-900">Govt. Exam Tayyari</h3>
+                                            <p class="text-xs text-slate-600 mt-0.5">SSC, Railways, Banking, State Exams</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Preview Cards Linking to Every Dedicated Page -->
+            <section class="py-16 sm:py-20 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-3xl mx-auto mb-12">
+                        <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">Explore matHemantics Learning Classes</span>
+                        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">
+                            Navigate to Any Section
+                        </h2>
+                        <p class="mt-3 text-slate-600 text-base">
+                            Every section now has its own dedicated page for a cleaner, faster browsing experience.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <a href="#courses" class="group p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center font-bold mb-4">📚</div>
+                            <h3 class="text-lg font-bold text-navy-900 group-hover:text-amber-600 transition-colors">Courses & Batches</h3>
+                            <p class="text-sm text-slate-600 mt-1.5">View full syllabus highlights, timings, and batch details for all 4 teaching tracks.</p>
+                            <span class="inline-block mt-4 text-xs font-bold text-amber-600">Open Courses Page →</span>
+                        </a>
+
+                        <a href="#students-corner" class="group p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center font-bold mb-4">⭐</div>
+                            <h3 class="text-lg font-bold text-navy-900 group-hover:text-amber-600 transition-colors">Students Corner</h3>
+                            <p class="text-sm text-slate-600 mt-1.5">Read verified student feedback and share your own thought or star rating.</p>
+                            <span class="inline-block mt-4 text-xs font-bold text-amber-600">Open Students Corner →</span>
+                        </a>
+
+                        <a href="#articles" class="group p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold mb-4">✍️</div>
+                            <h3 class="text-lg font-bold text-navy-900 group-hover:text-amber-600 transition-colors">Articles by Author</h3>
+                            <p class="text-sm text-slate-600 mt-1.5">Shortcut tricks, exam strategy guides, and motivation written by the teacher.</p>
+                            <span class="inline-block mt-4 text-xs font-bold text-amber-600">Open Articles Page →</span>
+                        </a>
+
+                        <a href="#resources" class="group p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-pink-100 text-pink-700 flex items-center justify-center font-bold mb-4">🔗</div>
+                            <h3 class="text-lg font-bold text-navy-900 group-hover:text-amber-600 transition-colors">Connect & Resources</h3>
+                            <p class="text-sm text-slate-600 mt-1.5">Direct links to Instagram, YouTube, WhatsApp, Goodreads & my Amazon book.</p>
+                            <span class="inline-block mt-4 text-xs font-bold text-amber-600">Open Resources Page →</span>
+                        </a>
+
+                        <a href="#location" class="group p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center font-bold mb-4">📍</div>
+                            <h3 class="text-lg font-bold text-navy-900 group-hover:text-amber-600 transition-colors">Location & Map</h3>
+                            <p class="text-sm text-slate-600 mt-1.5">Find our Indore coaching center on Google Maps with timings and directions.</p>
+                            <span class="inline-block mt-4 text-xs font-bold text-amber-600">Open Location Page →</span>
+                        </a>
+
+                        <a href="#contact" class="group p-6 rounded-2xl bg-navy-900 text-white border border-navy-800 hover:border-amber-400 hover:shadow-lg transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-amber-500 text-navy-950 flex items-center justify-center font-bold mb-4">🎯</div>
+                            <h3 class="text-lg font-bold text-white group-hover:text-amber-400 transition-colors">Book Free Demo</h3>
+                            <p class="text-sm text-slate-300 mt-1.5">Fill out a quick form to reserve a free offline or online demo session.</p>
+                            <span class="inline-block mt-4 text-xs font-bold text-amber-400">Open Booking Page →</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Choose Us Highlights -->
+            <section class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-2xl mx-auto mb-12">
+                        <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">Why Choose Us</span>
+                        <h2 class="mt-2 text-3xl font-extrabold text-navy-900">Built for Real Understanding</h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                            <h3 class="font-bold text-navy-900 text-base mb-2">Bilingual Teaching</h3>
+                            <p class="text-sm text-slate-600">Easy explanations in both Hindi and English so no concept feels difficult.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                            <h3 class="font-bold text-navy-900 text-base mb-2">Small Batch Focus</h3>
+                            <p class="text-sm text-slate-600">Personal attention to every student with regular parent/progress updates.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                            <h3 class="font-bold text-navy-900 text-base mb-2">Weekly Mock Tests</h3>
+                            <p class="text-sm text-slate-600">Sunday test series to build speed, accuracy, and exam-hall confidence.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                            <h3 class="font-bold text-navy-900 text-base mb-2">Short Tricks + Basics</h3>
+                            <p class="text-sm text-slate-600">Strong fundamentals first, followed by smart shortcuts for fast solving.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =================================================================
+             PAGE 2: COURSES (#courses)
+             ================================================================= -->
+        <div id="page-courses" data-page="courses" class="page-view hidden">
+            <!-- Dedicated Page Header -->
+            <section class="bg-navy-900 text-white py-14 sm:py-20">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <span class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Academic Programs</span>
+                    <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold tracking-tight">Our Courses & Batches</h1>
+                    <p class="mt-4 text-slate-300 max-w-2xl mx-auto text-base sm:text-lg">
+                        Structured, syllabus-focused coaching across school, college, and government competitive exams.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Detailed 4 Course Cards -->
+            <section class="py-16 sm:py-20 bg-slate-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                    <!-- Track 1 -->
+                    <article class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3.5 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-bold">Track 01 • School Foundation</span>
+                                <span class="text-xs font-semibold text-slate-500">Offline & Online</span>
+                            </div>
+                            <h2 class="text-2xl font-extrabold text-navy-900">Class 5th to 10th (All Subjects)</h2>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Complete school curriculum support designed to build rock-solid fundamentals and help students score top marks in school & board exams.</p>
+                            <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Mathematics, Science, Social Studies, English & Hindi</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>NCERT & State Board complete syllabus coverage</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Daily homework guidance & chapter-wise tests</span></li>
+                            </ul>
+                        </div>
+                        <div class="mt-8 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+                            <span class="text-xs font-semibold text-slate-500">Batch: Noon & Evening</span>
+                            <a href="#contact" onclick="preselectCourse('Classes 5th to 10th (All Subjects)')" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-400 text-sm font-bold transition-colors">
+                                Book Free Demo →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Track 2 -->
+                    <article class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">Track 02 • Senior Secondary</span>
+                                <span class="text-xs font-semibold text-slate-500">Offline & Online</span>
+                            </div>
+                            <h2 class="text-2xl font-extrabold text-navy-900">Class 11th & 12th (PCM)</h2>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">In-depth coaching for Physics, Chemistry, and Mathematics focused on Board excellence along with a strong conceptual base for JEE.</p>
+                            <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Mathematics</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Physics</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Chemistry</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Hindi</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>English</span></li>
+                                 <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>CS/IT</span></li>
+                            </ul>
+                        </div>
+                        <div class="mt-8 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+                            <span class="text-xs font-semibold text-slate-500">Batch: Noon & Evening</span>
+                            <a href="#contact" onclick="preselectCourse('Classes 11th & 12th (PCM)')" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-400 text-sm font-bold transition-colors">
+                                Book Free Demo →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Track 3 -->
+                    <article class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Track 03 • Higher Education</span>
+                                <span class="text-xs font-semibold text-slate-500">Offline</span>
+                            </div>
+                            <h2 class="text-2xl font-extrabold text-navy-900">College Mathematics (B.Sc, M.Sc, B.Tech, BA, BCA, MCA semester/yearly coaching)</h2>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Semester-wise university mathematics coaching designed to simplify proofs, theorems, and advanced problem-solving.</p>
+                            <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Calculus, Differential Equations & Linear Algebra</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Real Analysis, Abstract Algebra & Discrete Maths</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Previous year university paper solutions</span></li>
+                            </ul>
+                        </div>
+                        <div class="mt-8 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+                            <span class="text-xs font-semibold text-slate-500">Batch: Flexible Semester Slots</span>
+                            <a href="#contact" onclick="preselectCourse('College Mathematics (B.Sc/B.Tech/BCA/M.Sc)')" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-400 text-sm font-bold transition-colors">
+                                Book Free Demo →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Track 4 -->
+                    <article class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3.5 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold">Track 04 • Competitive Exams</span>
+                                <span class="text-xs font-semibold text-slate-500">Offline</span>
+                            </div>
+                            <h2 class="text-2xl font-extrabold text-navy-900">Govt. Exam Tayyari</h2>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Focused preparation for SSC (CGL/CHSL/MTS), Railways (NTPC/Group D), Banking, and State Exams with speed-building shortcuts.</p>
+                            <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Quantitative Aptitude (Arithmetic + Advance Maths)</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Logical Reasoning, Short Tricks & Mental Maths</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Hindi & English Languages</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-amber-500 font-bold">✓</span><span>Weekly full-length timed mock tests & analysis</span></li>
+                            </ul>
+                        </div>
+                        <div class="mt-8 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+                            <span class="text-xs font-semibold text-slate-500">Batch: Available</span>
+                            <a href="#contact" onclick="preselectCourse('Govt Exam Tayyari (SSC/Railways/Banking/PSC)')" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-400 text-sm font-bold transition-colors">
+                                Book Free Demo →
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+        </div>
+
+        <!-- =================================================================
+             PAGE 3: STUDENTS CORNER (#students-corner)
+             ================================================================= -->
+        <div id="page-students-corner" data-page="students-corner" class="page-view hidden">
+            <!-- Dedicated Page Header -->
+            <section class="bg-navy-900 text-white py-14 sm:py-20">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <span class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Students Corner</span>
+                    <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold tracking-tight">Students' Thoughts & Feedback</h1>
+                    <p class="mt-4 text-slate-300 max-w-2xl mx-auto text-base sm:text-lg">
+                        Read what our students say about their learning journey — or share your own thought below!
+                    </p>
+                </div>
+            </section>
+
+            <section class="py-16 sm:py-20 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Feedback Cards Grid -->
+                    <div id="feedback-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-14"></div>
+
+                    <!-- Share Your Thought / Feedback Form -->
+                    <div class="max-w-3xl mx-auto bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                        <div class="mb-6 text-center sm:text-left">
+                            <h2 class="text-xl font-bold text-navy-900">Share Your Thought / Feedback</h2>
+                            <p class="text-sm text-slate-600 mt-1">Your feedback will appear immediately above and persist in your browser.</p>
+                        </div>
+
+                        <form id="feedback-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="fb-name" class="block text-sm font-semibold text-navy-900 mb-1.5">Your Name <span class="text-rose-500">*</span></label>
+                                    <input type="text" id="fb-name" required placeholder="e.g., Priya Verma"
+                                        class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+                                </div>
+                                <div>
+                                    <label for="fb-track" class="block text-sm font-semibold text-navy-900 mb-1.5">Class / Exam Track <span class="text-rose-500">*</span></label>
+                                    <select id="fb-track" required
+                                        class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+                                        <option value="" disabled selected>Select your track...</option>
+                                        <option value="Class 5–10 Student">Class 5–10 Student</option>
+                                        <option value="Class 11–12 PCM">Class 11–12 PCM</option>
+                                        <option value="College Mathematics">College Mathematics</option>
+                                        <option value="SSC CGL Aspirant">SSC CGL Aspirant</option>
+                                        <option value="Govt Exam Aspirant">Govt Exam Aspirant</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Star Rating Selector -->
+                            <div>
+                                <label class="block text-sm font-semibold text-navy-900 mb-1.5">Your Rating <span class="text-rose-500">*</span></label>
+                                <div class="flex items-center gap-2" id="star-selector">
+                                    <button type="button" data-rating="1" class="star-btn p-1 text-2xl text-amber-400 hover:scale-110 transition-transform" aria-label="1 star">★</button>
+                                    <button type="button" data-rating="2" class="star-btn p-1 text-2xl text-amber-400 hover:scale-110 transition-transform" aria-label="2 stars">★</button>
+                                    <button type="button" data-rating="3" class="star-btn p-1 text-2xl text-amber-400 hover:scale-110 transition-transform" aria-label="3 stars">★</button>
+                                    <button type="button" data-rating="4" class="star-btn p-1 text-2xl text-amber-400 hover:scale-110 transition-transform" aria-label="4 stars">★</button>
+                                    <button type="button" data-rating="5" class="star-btn p-1 text-2xl text-amber-400 hover:scale-110 transition-transform" aria-label="5 stars">★</button>
+                                    <span id="rating-label" class="ml-2 text-xs font-semibold text-slate-500">5 / 5 Stars</span>
+                                </div>
+                                <input type="hidden" id="fb-rating" value="5">
+                            </div>
+
+                            <div>
+                                <label for="fb-quote" class="block text-sm font-semibold text-navy-900 mb-1.5">Your Thought or Feedback <span class="text-rose-500">*</span></label>
+                                <textarea id="fb-quote" rows="3" required placeholder="Write how the classes helped you..."
+                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 resize-none"></textarea>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                <button type="submit"
+                                    class="px-6 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-400 font-bold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer">
+                                    Post to Students Corner
+                                </button>
+                                <span id="fb-success-msg" class="hidden text-sm font-semibold text-emerald-700">
+                                    ✓ Thank you! Your feedback has been posted.
+                                </span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =================================================================
+             PAGE 4: ARTICLES BY AUTHOR (#articles)
+             ================================================================= -->
+        <div id="page-articles" data-page="articles" class="page-view hidden">
+            <!-- Dedicated Page Header -->
+            <section class="bg-navy-900 text-white py-14 sm:py-20">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <span class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Read & Learn</span>
+                    <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold tracking-tight">Articles by the Author</h1>
+                    <p class="mt-4 text-slate-300 max-w-2xl mx-auto text-base sm:text-lg">
+                        Handwritten guides, shortcut methods, and practical advice for boards, college semesters, and competitive exams.
+                    </p>
+                </div>
+            </section>
+
+            <section class="py-16 sm:py-20 bg-slate-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Author Bio Bar -->
+                    <!-- TODO: Update your name, initials/photo, and short author bio below -->
+                    <div class="max-w-4xl mx-auto mb-10 p-5 sm:p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
+                        <div>
+                            <img src="PIC.jpeg" alt="A descriptive caption for accessibility" width="150" height="100">
+                        </div>
+                        <div class="flex-1">
+                            <h2 class="text-lg font-bold text-navy-900">Mr. Hemant Gavde<span class="text-xs font-semibold text-amber-600 bg-amber-50 px-2.5 py-0.5 rounded-full ml-1.5">M.Sc in Mathematics, Author & Educator, Founder of #mlc</span></h2>
+                            <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                                Teacher, mathematics enthusiast, and author dedicated to making tough concepts simple for school students, college scholars, and government exam aspirants.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Category Filter Tabs -->
+                    <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10" id="article-filters">
+                        <button type="button" data-category="All" class="filter-btn active px-4 py-2 rounded-full text-sm font-bold bg-navy-900 text-white shadow-sm transition-colors cursor-pointer">All</button>
+                        <button type="button" data-category="Maths Tricks" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-amber-400 transition-colors cursor-pointer">Maths Tricks</button>
+                        <button type="button" data-category="Exam Strategy" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-amber-400 transition-colors cursor-pointer">Exam Strategy</button>
+                        <button type="button" data-category="Student Life" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-amber-400 transition-colors cursor-pointer">Student Life</button>
+                    </div>
+
+                    <!-- Articles Grid -->
+                    <!-- TODO: Edit the ARTICLES_DATA array in the <script> section below to add your own real articles -->
+                    <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =================================================================
+             PAGE 5: CONNECT & RESOURCES (#resources)
+             ================================================================= -->
+        <div id="page-resources" data-page="resources" class="page-view hidden">
+            <!-- Dedicated Page Header -->
+            <section class="bg-navy-900 text-white py-14 sm:py-20">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <span class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Connect & Resources</span>
+                    <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold tracking-tight">Follow, Read & Connect Directly</h1>
+                    <p class="mt-4 text-slate-300 max-w-2xl mx-auto text-base sm:text-lg">
+                        Get daily study tips, free video lectures, my Goodreads reading list, Amazon book link, or chat directly on WhatsApp.
+                    </p>
+                </div>
+            </section>
+
+            <section class="py-16 sm:py-24 bg-slate-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+
+                        <!-- 1. INSTAGRAM BUTTON -->
+                        <!-- TODO: Replace https://instagram.com/yourhandle with your real Instagram profile URL -->
+                        <a href="https://instagram.com/mathemantics43" target="_blank" rel="noopener noreferrer"
+                           class="group flex flex-col items-center justify-center p-8 rounded-2xl bg-gradient-to-br from-pink-500 via-rose-500 to-amber-500 text-white shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
+                            <div class="w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <span class="font-bold text-lg">Instagram</span>
+                            <span class="text-xs text-white/90 mt-1 text-center">Daily Tips & Reels</span>
+                        </a>
+
+                        <!-- 2. YOUTUBE BUTTON -->
+                        <!-- TODO: Replace https://youtube.com/@yourchannel with your real YouTube channel URL -->
+                        <a href="https://youtube.com/@yourchannel" target="_blank" rel="noopener noreferrer"
+                           class="group flex flex-col items-center justify-center p-8 rounded-2xl bg-red-600 hover:bg-red-700 text-white shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
+                            <div class="w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M19.812 5.418c.861.23 1.538.907 1.768 1.768C21.998 8.746 22 12 22 12s0 3.255-.418 4.814a2.504 2.504 0 0 1-1.768 1.768c-1.56.419-7.814.419-7.814.419s-6.255 0-7.814-.419a2.505 2.505 0 0 1-1.768-1.768C2 15.255 2 12 2 12s0-3.255.417-4.814a2.507 2.507 0 0 1 1.768-1.768C5.744 5 11.998 5 11.998 5s6.255 0 7.814.418ZM15.194 12 10 15V9l5.194 3Z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <span class="font-bold text-lg">YouTube</span>
+                            <span class="text-xs text-white/90 mt-1 text-center">Free Video Lectures</span>
+                        </a>
+
+                        <!-- 3. WHATSAPP DIRECT BUTTON -->
+                        <!-- TODO: Replace 919876543210 with your real WhatsApp number (include country code, no + or spaces) -->
+                        <a href="https://wa.me/919685165987" target="_blank" rel="noopener noreferrer"
+                           class="group flex flex-col items-center justify-center p-8 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
+                            <div class="w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                                    <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.982-1.414A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.958 7.958 0 0 1-4.107-1.132l-.294-.176-3.048.865.875-2.97-.192-.307A7.96 7.96 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+                                </svg>
+                            </div>
+                            <span class="font-bold text-lg">WhatsApp Direct</span>
+                            <span class="text-xs text-white/90 mt-1 text-center">Instant Chat & Help</span>
+                        </a>
+
+                        <!-- 4. GOODREADS ACCOUNT BUTTON -->
+                        <!-- TODO: Replace https://goodreads.com/yourprofile with your real Goodreads profile URL -->
+                        <a href="https://www.goodreads.com/hematics43" target="_blank" rel="noopener noreferrer"
+                           class="group flex flex-col items-center justify-center p-8 rounded-2xl bg-[#553B08] hover:bg-[#3e2b06] text-white shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
+                            <div class="w-14 h-14 rounded-2xl bg-white/15 backdrop-blur-sm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                                </svg>
+                            </div>
+                            <span class="font-bold text-lg">Goodreads</span>
+                            <span class="text-xs text-white/90 mt-1 text-center">My Books</span>
+                        </a>
+
+                        <!-- 5. AMAZON BOOK LINK BUTTON -->
+                        <!-- TODO: Replace https://amazon.in/your-book-link with your real Amazon book URL -->
+                        <a href="https://www.amazon.in/stores/author/B0GN3FR5Q3?ingress=0&visitId=028112c3-4f6e-4652-87df-dd1c100def02&ref_=aufs_ap_ahdr_dsk_aa" target="_blank" rel="noopener noreferrer"
+                           class="group flex flex-col items-center justify-center p-8 rounded-2xl bg-[#FF9900] hover:bg-[#e68a00] text-navy-950 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200">
+                            <div class="w-14 h-14 rounded-2xl bg-navy-950/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                                <svg class="w-7 h-7 text-navy-950" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                            </div>
+                            <span class="font-bold text-lg">Amazon Book</span>
+                            <span class="text-xs text-navy-900/80 font-medium mt-1 text-center">Buy / View My Book</span>
+                        </a>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =================================================================
+             PAGE 6: LOCATION & GOOGLE MAP (#location)
+             ================================================================= -->
+        <div id="page-location" data-page="location" class="page-view hidden">
+            <!-- Dedicated Page Header -->
+            <section class="bg-navy-900 text-white py-14 sm:py-20">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <span class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Visit Us</span>
+                    <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold tracking-tight">Find Our Coaching Center</h1>
+                    <p class="mt-4 text-slate-300 max-w-2xl mx-auto text-base sm:text-lg">
+                        Drop by for an in-person counseling session or to attend a free offline demo class in Indore.
+                    </p>
+                </div>
+            </section>
+
+            <section class="py-16 sm:py-20 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                        <!-- Embedded Google Map -->
+                        <div class="lg:col-span-7 rounded-3xl overflow-hidden shadow-lg border border-slate-200 bg-slate-100 min-h-[340px] sm:min-h-[450px]">
+                            <!-- TODO: Replace the src="" below with your exact Google Maps embed iframe URL -->
+                            <iframe
+                                title="matHemantics Learning Classes Location Map"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.483680469181!2d75.85442160000001!3d22.710256899999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fdf69195a90b%3A0x25bda699b07fbfa5!2smatHemantics%20Learning%20Classes!5e0!3m2!1sen!2sin!4v1797597830147!5m2!1sen!2sin"
+                                class="w-full h-full border-0 min-h-[340px] sm:min-h-[450px]"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+
+                        <!-- Location Details Card -->
+                        <div class="lg:col-span-5 bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold mb-4">Offline Classroom</span>
+                                <h2 class="text-2xl font-bold text-navy-900">matHemantics Learning Classes</h2>
+                                <p class="text-sm text-slate-500 mt-1">Indore, Madhya Pradesh, India</p>
+
+                                <div class="mt-6 space-y-5 text-sm text-slate-700">
+                                    <div class="flex items-start gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-amber-600 flex items-center justify-center shrink-0">
+                                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                        </div>
+                                        <div>
+                                            <p class="font-bold text-navy-900">Coaching Address</p>
+                                            <!-- TODO: Replace with your exact street address & landmark -->
+                                            <p class="text-slate-600 mt-0.5 leading-relaxed">Your Coaching Address, Near Main Landmark, Indore, Madhya Pradesh - 452001</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-start gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-amber-600 flex items-center justify-center shrink-0">
+                                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        </div>
+                                        <div>
+                                            <p class="font-bold text-navy-900">Batch Timings</p>
+                                            <p class="text-slate-600 mt-0.5">Mon – Sat: 7:00 AM – 8:30 PM</p>
+                                            <p class="text-slate-500 text-xs mt-0.5">Sunday: Weekly Tests & Doubt Sessions</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-start gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-amber-600 flex items-center justify-center shrink-0">
+                                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                        </div>
+                                        <div>
+                                            <p class="font-bold text-navy-900">Phone Number</p>
+                                            <!-- TODO: Replace with your real phone number -->
+                                            <a href="tel:+91968515987" class="text-slate-600 hover:text-amber-600 font-medium transition-colors">+91 96851 65987</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <!-- TODO: Replace with your real Google Maps share link -->
+                                <a href="https://maps.app.goo.gl/P1hkGRgCpc5utQNb6" target="_blank" rel="noopener noreferrer"
+                                   class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-400 font-bold text-sm shadow-sm transition-colors">
+                                    Get Directions
+                                </a>
+                                <!-- TODO: Replace 919876543210 with your real WhatsApp number -->
+                                <a href="https://wa.me/919685165987?text=Hello%2C%20please%20share%20your%20exact%20coaching%20location." target="_blank" rel="noopener noreferrer"
+                                   class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition-colors">
+                                    WhatsApp Direct
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =================================================================
+             PAGE 7: BOOK DEMO / CONTACT (#contact)
+             ================================================================= -->
+        <div id="page-contact" data-page="contact" class="page-view hidden">
+            <!-- Dedicated Page Header -->
+            <section class="bg-navy-900 text-white py-14 sm:py-20">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <span class="text-amber-400 font-bold text-xs sm:text-sm uppercase tracking-wider">Free Demo & Contact</span>
+                    <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold tracking-tight">Book Your Free Demo Class</h1>
+                    <p class="mt-4 text-slate-300 max-w-2xl mx-auto text-base sm:text-lg">
+                        Fill in your details below and we will get back to you promptly with batch timings and demo class details.
+                    </p>
+                </div>
+            </section>
+
+            <section class="py-16 sm:py-20 bg-white">
+                <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-lg">
+                        <form id="demo-form" class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="student-name" class="block text-sm font-semibold text-navy-900 mb-2">Student / Parent Name <span class="text-rose-500">*</span></label>
+                                    <input type="text" id="student-name" name="name" required placeholder="e.g., Rahul Sharma"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+                                </div>
+                                <div>
+                                    <label for="student-phone" class="block text-sm font-semibold text-navy-900 mb-2">Phone / WhatsApp Number <span class="text-rose-500">*</span></label>
+                                    <input type="tel" id="student-phone" name="phone" required pattern="[0-9+\-\s]{10,15}" placeholder="e.g., 9876543210"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="student-course" class="block text-sm font-semibold text-navy-900 mb-2">Class / Exam <span class="text-rose-500">*</span></label>
+                                    <select id="student-course" name="course" required
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+                                        <option value="" disabled selected>Select your course...</option>
+                                        <option value="Classes 5th to 10th (All Subjects)">Classes 5th to 10th (All Subjects)</option>
+                                        <option value="Classes 11th & 12th (PCM)">Classes 11th & 12th (PCM)</option>
+                                        <option value="College Mathematics (B.Sc/B.Tech/BCA/M.Sc)">College Mathematics (B.Sc / B.Tech / BCA / M.Sc)</option>
+                                        <option value="Govt Exam Tayyari (SSC/Railways/Banking/PSC)">Govt Exam Tayyari (SSC / Railways / Banking / PSC)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-navy-900 mb-2">Preferred Mode <span class="text-rose-500">*</span></label>
+                                    <div class="grid grid-cols-2 gap-3">
+                                        <label class="flex items-center justify-center gap-2 px-4 py-3 rounded-xl border border-slate-300 bg-white cursor-pointer hover:border-amber-500 transition-colors">
+                                            <input type="radio" name="mode" value="Offline Classroom" checked class="text-amber-500 focus:ring-amber-500">
+                                            <span class="text-sm font-medium text-slate-800">Offline</span>
+                                        </label>
+                                        <label class="flex items-center justify-center gap-2 px-4 py-3 rounded-xl border border-slate-300 bg-white cursor-pointer hover:border-amber-500 transition-colors">
+                                            <input type="radio" name="mode" value="Online Live Class" class="text-amber-500 focus:ring-amber-500">
+                                            <span class="text-sm font-medium text-slate-800">Online</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="student-message" class="block text-sm font-semibold text-navy-900 mb-2">Message / Specific Subjects (Optional)</label>
+                                <textarea id="student-message" name="message" rows="3" placeholder="Mention your school/college, board, target exam, or preferred batch timing..."
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 resize-none"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full py-4 px-6 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-400 font-bold text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 cursor-pointer">
+                                Request Free Demo Class
+                            </button>
+                        </form>
+
+                        <!-- Success Feedback Message Box -->
+                        <div id="form-success" class="hidden mt-6 p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-center">
+                            <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-3">
+                                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <h3 class="text-lg font-bold text-emerald-900">Thank You! Your Request is Received.</h3>
+                            <p id="success-details" class="text-sm text-emerald-800 mt-2 leading-relaxed"></p>
+                            <button type="button" onclick="resetDemoForm()" class="mt-4 px-5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors">
+                                Submit Another Inquiry
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Full Article Reading Modal (Accessible from Articles Page) -->
+    <div id="article-modal" class="fixed inset-0 z-[60] hidden bg-navy-950/75 backdrop-blur-sm overflow-y-auto p-4 sm:p-6 flex items-start justify-center" role="dialog" aria-modal="true" aria-labelledby="modal-article-title">
+        <div class="bg-white w-full max-w-3xl rounded-3xl shadow-2xl border border-slate-200 my-8 overflow-hidden relative">
+            <div class="sticky top-0 bg-white/95 backdrop-blur-md border-b border-slate-100 px-6 sm:px-8 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <span id="modal-article-category" class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold"></span>
+                    <span id="modal-article-meta" class="text-xs font-medium text-slate-500"></span>
+                </div>
+                <button type="button" onclick="closeArticleModal()" aria-label="Close article"
+                    class="p-2 rounded-xl text-slate-500 hover:text-navy-900 hover:bg-slate-100 transition-colors cursor-pointer">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div class="px-6 sm:px-10 py-8">
+                <h2 id="modal-article-title" class="text-2xl sm:text-3xl font-extrabold text-navy-900 leading-tight mb-6"></h2>
+                <div id="modal-article-body" class="space-y-4 text-slate-700 text-base leading-relaxed"></div>
+                <div class="mt-8 p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-600 mb-1">Author's Note</p>
+                    <p id="modal-article-note" class="text-sm text-slate-700 italic"></p>
+                </div>
+                <div class="mt-8 flex justify-end">
+                    <button type="button" onclick="closeArticleModal()"
+                        class="px-6 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition-colors cursor-pointer">
+                        Close Article
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER (PERSISTENT) ==================== -->
+    <footer class="bg-navy-950 text-slate-300 pt-16 pb-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-navy-900 flex items-center justify-center text-amber-400 shadow-md group-hover:bg-navy-800 transition-colors">
+                        <div>
+                            <img src="logo1.png" alt="A descriptive caption for accessibility" width="150" height="100">
+                        </div>
+                    </div>
+                        <span class="text-xl font-extrabold text-white tracking-tight">matHemantics Learning Classes</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Dedicated coaching for Classes 5th to 12th, College Mathematics, and Government Exam Tayyari. Building strong concepts for lifelong success.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Pages</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-amber-400 transition-colors">Home</a></li>
+                        <li><a href="#courses" class="hover:text-amber-400 transition-colors">Courses</a></li>
+                        <li><a href="#students-corner" class="hover:text-amber-400 transition-colors">Students Corner</a></li>
+                        <li><a href="#articles" class="hover:text-amber-400 transition-colors">Articles by Author</a></li>
+                        <li><a href="#resources" class="hover:text-amber-400 transition-colors">Connect & Resources</a></li>
+                        <li><a href="#location" class="hover:text-amber-400 transition-colors">Location & Map</a></li>
+                        <li><a href="#contact" class="hover:text-amber-400 transition-colors">Book Free Demo</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Visit</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            <span>49/2 Moti Tabela, Near Collector Office, Indore-452001, M.P.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                                           </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact Directly</h4>
+                    <p class="text-sm text-slate-400 mb-4">Have a question about batches or fees? Reach out on call or WhatsApp.</p>
+                    <div class="space-y-3">
+                        <a href="tel:+919685165987" class="flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition-colors">
+                            +91 96851 65987
+                        </a>
+                        <a href="https://wa.me/919685165987?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20classes." target="_blank" rel="noopener noreferrer"
+                           class="flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition-colors shadow-sm">
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick-Access Social & Book Pill Bar -->
+            <div class="py-6 border-b border-slate-800 flex flex-wrap items-center justify-center gap-3">
+                <!-- TODO: Update these quick-access placeholder URLs with your real links -->
+                <a href="https://instagram.com/mathemantics43" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-pink-600 text-white text-xs font-semibold transition-colors">
+                    Instagram
+                </a>
+                <a href="https://youtube.com/@astromaths" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-red-600 text-white text-xs font-semibold transition-colors">
+                    YouTube
+                </a>
+                <a href="https://wa.me/919685165987" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-emerald-600 text-white text-xs font-semibold transition-colors">
+                    WhatsApp Direct
+                </a>
+                <a href="https://www.goodreads.com/hematics43" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-[#553B08] text-white text-xs font-semibold transition-colors">
+                    Goodreads
+                </a>
+                <a href="https://www.amazon.in/stores/author/B0GN3FR5Q3?ingress=0&visitId=028112c3-4f6e-4652-87df-dd1c100def02&ref_=aufs_ap_ahdr_dsk_aa" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-[#FF9900] hover:text-navy-950 text-white text-xs font-semibold transition-colors">
+                    Amazon Book Link
+                </a>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> matHemantics Learning Classes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP DIRECT BUTTON (PERSISTENT) ==================== -->
+    <!-- TODO: Replace 919876543210 with your real WhatsApp number -->
+    <a href="https://wa.me/919685165987?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20classes."
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chat directly on WhatsApp"
+       class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-2xl hover:shadow-emerald-600/40 hover:scale-105 transition-all duration-200">
+        <svg class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.982-1.414A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.958 7.958 0 0 1-4.107-1.132l-.294-.176-3.048.865.875-2.97-.192-.307A7.96 7.96 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+        </svg>
+        <span class="hidden sm:inline">WhatsApp Direct</span>
+    </a>
+
+    <!-- ==================== ROUTER & INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // ==================== CLIENT-SIDE MULTI-PAGE ROUTER ====================
+        const VALID_ROUTES = ['home', 'courses', 'students-corner', 'articles', 'resources', 'location', 'contact'];
+        const pages = document.querySelectorAll('[data-page]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function navigateToRoute() {
+            const rawHash = window.location.hash.replace('#', '').trim().toLowerCase();
+            const activeRoute = VALID_ROUTES.includes(rawHash) ? rawHash : 'home';
+
+            // Show only the active page
+            pages.forEach(page => {
+                if (page.getAttribute('data-page') === activeRoute) {
+                    page.classList.remove('hidden');
+                } else {
+                    page.classList.add('hidden');
+                }
+            });
+
+            // Highlight active navigation link
+            navLinks.forEach(link => {
+                const route = link.getAttribute('data-route');
+                if (route === activeRoute) {
+                    link.classList.add('text-amber-600', 'border-amber-500');
+                    link.classList.remove('text-slate-600', 'border-transparent');
+                } else {
+                    link.classList.remove('text-amber-600', 'border-amber-500');
+                    link.classList.add('text-slate-600', 'border-transparent');
+                }
+            });
+
+            // Smooth scroll to top when switching pages
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        window.addEventListener('hashchange', navigateToRoute);
+        window.addEventListener('DOMContentLoaded', navigateToRoute);
+
+        // Mobile navigation toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMobileMenu() {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden', !isHidden);
+            iconOpen.classList.toggle('hidden', isHidden);
+            iconClose.classList.toggle('hidden', !isHidden);
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+
+        // Helper to prevent XSS
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // ==================== FREE DEMO FORM (#contact) ====================
+        function preselectCourse(courseValue) {
+            const selectEl = document.getElementById('student-course');
+            if (selectEl) {
+                selectEl.value = courseValue;
+            }
+        }
+
+        const demoForm = document.getElementById('demo-form');
+const formSuccess = document.getElementById('form-success');
+const successDetails = document.getElementById('success-details');
+
+demoForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    const name = document.getElementById('student-name').value.trim();
+    const phone = document.getElementById('student-phone').value.trim();
+    const course = document.getElementById('student-course').value;
+    const mode = document.querySelector('input[name="mode"]:checked').value;
+    const message = document.getElementById('student-message').value.trim();
+
+    // Format the WhatsApp message
+    const whatsappNumber = '919685165987'; // Your number with country code 91
+    const text = `Hello, I want to book a Free Demo Class:\n`
+        + `*Name:* ${name}\n`
+        + `*Phone:* ${phone}\n`
+        + `*Course:* ${course}\n`
+        + `*Mode:* ${mode}\n`
+        + `*Message:* ${message || 'N/A'}`;
+
+    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+
+    // Show success message with a fallback button
+    successDetails.innerHTML = `
+        Hi <strong>${escapeHtml(name)}</strong>, your inquiry for <strong>${escapeHtml(course)}</strong> (${escapeHtml(mode)}) is ready.
+        <br><br>
+        <a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" 
+           class="inline-block px-5 py-2.5 rounded-lg bg-emerald-600 text-white font-bold">
+           Send Details on WhatsApp
+        </a>
+    `;
+
+    demoForm.classList.add('hidden');
+    formSuccess.classList.remove('hidden');
+
+    // Automatically open WhatsApp in a new tab
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
 });
 
-/* click outside to close */
-window.addEventListener('click', function(e) {
-  if (e.target.classList.contains('modal')) {
-    e.target.style.display = "none";
+        function resetDemoForm() {
+            demoForm.reset();
+            formSuccess.classList.add('hidden');
+            demoForm.classList.remove('hidden');
+        }
+
+        // ==================== STUDENTS CORNER (#students-corner) ====================
+        const DEFAULT_FEEDBACK = [
+            {
+                name: 'Ananya Verma',
+                track: 'Class 12 PCM',
+                rating: 5,
+                quote: 'Physics derivations and Calculus used to scare me before joining. The step-by-step explanations and weekly mock tests helped me score 94% in my pre-boards!'
+            },
+            {
+                name: 'Rohit Patel',
+                track: 'SSC CGL Aspirant',
+                rating: 5,
+                quote: 'The short tricks taught for Arithmetic and Reasoning literally saved me 15 minutes in my mock tests. Best place for serious Govt exam tayyari.'
+            },
+            {
+                name: 'Megha Joshi',
+                track: 'College Mathematics',
+                rating: 5,
+                quote: 'Real Analysis and Differential Equations became so much clearer after just two weeks. Easily cleared my B.Sc semester exams with top marks.'
+            }
+        ];
+
+        const FEEDBACK_STORAGE_KEY = 'shiksha_hub_students_feedback';
+
+        function getStoredFeedback() {
+            try {
+                const raw = localStorage.getItem(FEEDBACK_STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+                }
+            } catch (e) {
+                console.warn('Could not read feedback from localStorage:', e);
+            }
+            return DEFAULT_FEEDBACK;
+        }
+
+        function saveFeedback(items) {
+            try {
+                localStorage.setItem(FEEDBACK_STORAGE_KEY, JSON.stringify(items));
+            } catch (e) {
+                console.warn('Could not save feedback to localStorage:', e);
+            }
+        }
+
+        function renderStars(count) {
+            let html = '';
+            for (let i = 1; i <= 5; i++) {
+                html += `<span class="${i <= count ? 'text-amber-400' : 'text-slate-300'}">★</span>`;
+            }
+            return html;
+        }
+
+        function renderFeedbackCards() {
+            const grid = document.getElementById('feedback-grid');
+            const feedbackList = getStoredFeedback();
+            grid.innerHTML = feedbackList.map(item => `
+                <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-amber-300 transition-colors flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="text-lg tracking-wider" aria-label="${item.rating} out of 5 stars">${renderStars(item.rating)}</div>
+                            <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold">${escapeHtml(item.track)}</span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed italic">"${escapeHtml(item.quote)}"</p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-slate-200 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-navy-900 text-amber-400 flex items-center justify-center font-bold text-xs uppercase shrink-0">
+                            ${escapeHtml(item.name.slice(0, 2))}
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-navy-900 leading-none">${escapeHtml(item.name)}</p>
+                            <p class="text-xs text-slate-500 mt-1">Verified Student</p>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        const starBtns = document.querySelectorAll('.star-btn');
+        const ratingInput = document.getElementById('fb-rating');
+        const ratingLabel = document.getElementById('rating-label');
+
+        function updateStarSelector(value) {
+            ratingInput.value = value;
+            ratingLabel.textContent = `${value} / 5 Stars`;
+            starBtns.forEach(btn => {
+                const r = Number(btn.getAttribute('data-rating'));
+                btn.classList.toggle('text-amber-400', r <= value);
+                btn.classList.toggle('text-slate-300', r > value);
+            });
+        }
+
+        starBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                updateStarSelector(Number(btn.getAttribute('data-rating')));
+            });
+        });
+
+        const feedbackForm = document.getElementById('feedback-form');
+        const fbSuccessMsg = document.getElementById('fb-success-msg');
+
+        feedbackForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('fb-name').value.trim();
+            const track = document.getElementById('fb-track').value;
+            const rating = Number(document.getElementById('fb-rating').value) || 5;
+            const quote = document.getElementById('fb-quote').value.trim();
+
+            if (!name || !track || !quote) return;
+
+            const current = getStoredFeedback();
+            current.unshift({ name, track, rating, quote });
+            saveFeedback(current);
+            renderFeedbackCards();
+
+            feedbackForm.reset();
+            updateStarSelector(5);
+            fbSuccessMsg.classList.remove('hidden');
+            setTimeout(() => fbSuccessMsg.classList.add('hidden'), 4000);
+        });
+
+        // ==================== ARTICLES BY THE AUTHOR (#articles) ====================
+        // TODO: Replace these 3 sample articles with your own written articles
+        const ARTICLES_DATA = [
+            {
+                id: 'mental-maths-shortcuts',
+                title: '5 Mental Maths Shortcuts Every Competitive Exam Aspirant Should Know',
+                category: 'Maths Tricks',
+                date: 'Dec 10, 2026',
+                readTime: '4 min read',
+                excerpt: 'Stop wasting precious seconds on long multiplications and percentage conversions. Master these five reliable shortcuts for SSC, Railways, and Banking exams.',
+                body: [
+                    'In competitive government exams, every single second counts. Knowing the right formula gets you the answer, but knowing how to calculate mentally gives you the winning edge.',
+                    '1. Multiplying by 11: To multiply any two-digit number by 11, add its digits and place the sum in the middle. For example, 34 × 11: 3 + 4 = 7, so the answer is 374.',
+                    '2. Squaring Numbers Ending in 5: Take the digit before 5, multiply it by the next consecutive integer, and append 25. For example, 65² = (6 × 7) followed by 25 = 4225.',
+                    '3. Percentage Reversal Rule: Always remember that x% of y is equal to y% of x. Finding 16% of 25 is much faster when you flip it to 25% of 16, which is simply 4.',
+                    'Practice these tricks for just 10 minutes daily during your warm-up, and you will notice an immediate jump in both your speed and accuracy.'
+                ],
+                note: 'Shortcuts only work when your fundamentals are strong. Understand the logic behind each trick before using it in the exam hall.'
+            },
+            {
+                id: 'pcm-board-strategy',
+                title: 'How to Score 95+ in Class 12 PCM Without Burnout',
+                category: 'Exam Strategy',
+                date: 'Nov 28, 2026',
+                readTime: '5 min read',
+                excerpt: 'A realistic, balanced weekly study plan covering Physics derivations, Chemistry reactions, and Mathematics practice with proper revision cycles.',
+                body: [
+                    'Many Class 12 PCM students make the mistake of studying for 12 hours a day without a clear plan. Consistency always beats intensity when it comes to board and entrance preparation.',
+                    'Start by dividing your week into concept blocks and practice blocks. In Physics, maintain a dedicated notebook solely for derivations, SI units, and labeled diagrams. Revise one chapter every Sunday.',
+                    'For Chemistry, write out Organic named reactions on flashcards and practice Physical Chemistry numericals with a timer. In Mathematics, NCERT solved examples are your strongest foundation before moving to previous-year question papers.',
+                    'Finally, take at least one full-length 3-hour mock test every two weeks starting November. Writing under exam conditions removes fear and teaches you neat answer presentation.'
+                ],
+                note: 'Sleep well, revise regularly, and never hesitate to ask even the smallest doubt in class.'
+            },
+            {
+                id: 'consistency-over-motivation',
+                title: 'Why Discipline Beats Motivation for Every Student',
+                category: 'Student Life',
+                date: 'Nov 14, 2026',
+                readTime: '3 min read',
+                excerpt: 'Motivation fades after a few days, but simple daily habits carry you across the finish line—whether in school, college, or government exam preparation.',
+                body: [
+                    'Every student has days when they feel tired, distracted, or unsure about their progress. Waiting for motivation to strike before opening your textbook is a trap that delays real growth.',
+                    'Instead, build a simple non-negotiable routine. Decide a fixed time and place for studying each day, keep your phone in another room for 45-minute focus sprints, and celebrate small daily wins.',
+                    'Remember that studying just 2 focused hours every single day adds up to over 700 hours in a year. Small, steady efforts compound silently until one day your results speak for themselves.'
+                ],
+                note: 'Be proud of showing up on the hard days—those are the days that build real confidence.'
+            }
+        ];
+
+        let activeArticleCategory = 'All';
+
+        function renderArticles() {
+            const grid = document.getElementById('articles-grid');
+            const filtered = activeArticleCategory === 'All'
+                ? ARTICLES_DATA
+                : ARTICLES_DATA.filter(a => a.category === activeArticleCategory);
+
+            grid.innerHTML = filtered.map(article => `
+                <article class="bg-white rounded-2xl p-6 border border-slate-200 hover:border-amber-300 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-bold">${escapeHtml(article.category)}</span>
+                            <span class="text-xs text-slate-500 font-medium">${escapeHtml(article.readTime)}</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy-900 leading-snug">${escapeHtml(article.title)}</h3>
+                        <p class="text-xs text-slate-400 font-medium mt-1.5">${escapeHtml(article.date)}</p>
+                        <p class="text-sm text-slate-600 mt-3 leading-relaxed">${escapeHtml(article.excerpt)}</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100">
+                        <button type="button" onclick="openArticleModal('${article.id}')"
+                            class="inline-flex items-center gap-1.5 text-sm font-bold text-navy-900 hover:text-amber-600 transition-colors cursor-pointer">
+                            Read Full Article
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeArticleCategory = btn.getAttribute('data-category');
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                });
+                btn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+                btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                renderArticles();
+            });
+        });
+
+        const articleModal = document.getElementById('article-modal');
+
+        function openArticleModal(articleId) {
+            const article = ARTICLES_DATA.find(a => a.id === articleId);
+            if (!article) return;
+            document.getElementById('modal-article-category').textContent = article.category;
+            document.getElementById('modal-article-meta').textContent = `${article.date} • ${article.readTime}`;
+            document.getElementById('modal-article-title').textContent = article.title;
+            document.getElementById('modal-article-body').innerHTML = article.body.map(p => `<p>${escapeHtml(p)}</p>`).join('');
+            document.getElementById('modal-article-note').textContent = article.note;
+            articleModal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeArticleModal() {
+            articleModal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        articleModal.addEventListener('click', (e) => {
+            if (e.target === articleModal) closeArticleModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !articleModal.classList.contains('hidden')) {
+                closeArticleModal();
+            }
+        });
+
+        // Initial render on page load
+        renderFeedbackCards();
+        renderArticles();
+    </script>
+    <button onclick="openBest3Popup()" style="background:#f59e0b;color:#0f172a;font-weight:700;padding:8px 14px;border-radius:999px;border:none;cursor:pointer;font-size:14px;">
+  ★ Best 3
+</button>
+<script>
+  function openBest3Popup() {
+    document.getElementById('best3Overlay').classList.add('active');
   }
-});
+
+  function closeBest3Popup() {
+    document.getElementById('best3Overlay').classList.remove('active');
+  }
+
+  function selectBest3Course(courseName) {
+    closeBest3Popup();
+    // Pre-select course dropdown if your form has a <select> with matching option text
+    const select = document.querySelector('select[name="course"], #course, #demoCourse');
+    if (select) {
+      for (const opt of select.options) {
+        if (opt.text.toLowerCase().includes(courseName.toLowerCase().split(' ')[0])) {
+          select.value = opt.value;
+          break;
+        }
+      }
+    }
+  }
+
+  // Close when clicking outside the modal
+  document.getElementById('best3Overlay').addEventListener('click', function (e) {
+    if (e.target === this) closeBest3Popup();
+  });
+
+  // Close with Escape key
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeBest3Popup();
+  });
+
+  // Auto-open once per browser session after 1.2 seconds
+  window.addEventListener('DOMContentLoaded', function () {
+    if (!sessionStorage.getItem('best3PopupShown')) {
+      setTimeout(function () {
+        openBest3Popup();
+        sessionStorage.setItem('best3PopupShown', 'true');
+      }, 1200);
+    }
+  });
 </script>
-
-<div class="book-corner">
-  <a href="https://www.amazon.in/stores/Hemant-Gavde/author/B0GN3FR5Q3?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" class="book-btn amazon-book">
-    Amazon
-  </a>
-
-  <a href="https://www.goodreads.com/hematics43" target="_blank" class="book-btn goodreads-book">
-    Goodreads
-  </a>
-</div>
-
-
 </body>
 </html>
